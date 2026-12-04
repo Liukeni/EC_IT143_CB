@@ -1,0 +1,1 @@
+-- Step 3: Research trigger syntax using GETDATE().

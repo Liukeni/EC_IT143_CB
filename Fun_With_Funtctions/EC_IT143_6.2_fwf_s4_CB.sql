@@ -1,0 +1,2 @@
+-- Step 4: Research and test
+-- Using CHARINDEX to find the space and LEFT to extract the string.

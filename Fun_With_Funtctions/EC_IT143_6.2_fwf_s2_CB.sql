@@ -1,0 +1,1 @@
+-- Step 2: I need to find the space between the first and last name, then take everything to the left of that space.

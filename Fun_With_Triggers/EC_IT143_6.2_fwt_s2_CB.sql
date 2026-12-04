@@ -1,0 +1,1 @@
+-- Step 2: I need to use an AFTER UPDATE trigger to automatically insert the current date/time into the LastModifiedDate column.
